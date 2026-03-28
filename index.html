@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Genshin Impact</h1>
+        <div class="logo">
+            <img class="logo_img" src="./img/logo.webp" alt="">
+        </div>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Главная</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Переключатель навигации">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Интересное</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Астральный предел</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Другое
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Гайды</a></li>
+                    <li><a class="dropdown-item" href="#">Билды</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="#">Подробности сюжета</a></li>
+                </ul>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Поиск" aria-label="Поиск">
+                <button class="btn btn-outline-success" type="submit">Поиск</button>
+            </form>
+            </div>
+        </div>
+        </nav>
+    </header>
+    <main>
+        <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img class="characted" src="./img/characted.webp" class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+            <img class="cake" src="./img/cake.webp" class="d-block w-100" alt="">
+            </div>
+            <div class="carousel-item">
+            <img class="version" src="./img/version_6.4.webp" class="d-block w-100" alt="">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Предыдущий</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Следующий</span>
+        </button>
+        </div>
+        <h3>Основная информация о Genshin Impact</h3>
+        <p>Genshin Impact - игра с открытым миром от компании китайской miHoYo, вышедшая в 2020 году. По сюжету два близнеца-путешественника, Итер и Люмин, попадают в мир под названием Тейвар. Когда они наконец собираются покинуть его, путь им преграждает могущественная девушка - Хранитель Небесного Порядка. Она разлучет близнецов. Один из них пускается в странствие по Тейвару, а другой погружается в 500-летний сон... Игроки погружаются в историю именно от лица второго близнеца, который по прошествии 500 лет встречает проводника и комнаньона Паймон и отправляется в путешествие по Тейвару, чтобы отыскать родственника.</p>
+        <h2>Лента новостей</h2>
+            <div class="card text-bg-dark stream">
+                <img class="stream_img" src="./img/stream_6.5.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Стрим версии 6.5 "Луна VI"</h5>
+                    <p class="card-text">Промокоды, баннеры и не только</p>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+            <div class="card text-bg-dark linneya">
+                <img class="linneya_img" src="./img/linneya.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Официальный анонс Линнеи</h5>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+            <div class="card text-bg-dark astral_predel">
+                <img class="astral_predel_img" src="./img/astral_predel.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Астральный предел версии 6.4 "Луна V"</h5>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+            <div class="card text-bg-dark island_lempo">
+                <img class="island_lempo_img" src="img/island_lempo.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Зачищаем карту:</h5>
+                    <p class="card-text">Все сундуки на острове Лемпо (Нод-край)</p>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+            <div class="card text-bg-dark illuga">
+                <img class="illuga_img" src="./img/illuga.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Иллуги</h5>
+                    <p class="card-text">Лучшее оружие и артефакты</p>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+            <div class="card text-bg-dark varka">
+                <img class="varka_img" src="./img/varka.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Подробный разбор задания легенд Варки "Волк. Глава I"</h5>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+            <div class="card text-bg-dark mandragora">
+                <img class="mandragora_img" src="./img/mandragora.webp" class="card-img" alt="">
+                <div class="card-img-overlay">
+                    <h5 class="card-title">Шестнадцатикратная мандрагора</h5>
+                    <p class="card-text">Где находится и какой отряд лучше выбрать</p>
+                </div>
+            </div>
+            <a href="#">Перейти</a>
+        <button type="button" class="btn btn-primary" id="liveToastBtn">Нажми на меня</button>
+            <div class="toast-container position-fixed bottom-0 end-0 p-3">
+            <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+                <div class="toast-header">
+                <strong class="me-auto">Genshin Impact</strong>
+                <small>10 мин назад</small>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+                </div>
+                <div class="toast-body">
+                Привет, любитель Genshin Impact!
+                </div>
+            </div>
+            </div>
+    </main>
+    <footer>
+        <a href="https://genshin.hoyoverse.com/ru/home?ref=dtf.ru">Официальный сайт игры Genshin Impact</a>
+        <a href="#">Связаться с нами</a>
+    </footer>
+</body>
+</html>

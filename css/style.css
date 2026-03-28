@@ -1,0 +1,76 @@
+.logo {
+    text-align: center;
+}
+.logo_img {
+    width: 50px;
+    animation: rotation 8s infinite linear; 
+}
+.logo_img:hover {
+    animation-play-state: paused;
+}
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.characted {
+    width: 1514px;
+}
+.cake {
+    width: 1514px;
+}
+.version {
+    width: 1514px;
+}
+.stream {
+    position: absolute;
+    text-align: center;
+}
+.stream_img {
+    width: 1000px;
+}
+.linneya {
+    position: absolute;
+    text-align: center;
+}
+.linneya_img {
+    width: 1000px;
+}
+.astral_predel {
+    position: absolute;
+    text-align: center;
+}
+.astral_predel_img {
+    width: 1000px;
+}
+.island_lempo {
+    position: absolute;
+    text-align: center;
+}
+.island_lempo_img {
+    width: 1000px;
+}
+.illuga {
+    position: absolute;
+    text-align: center;
+}
+.illuga_img {
+    width: 1000px;
+}
+.varka {
+    position: absolute;
+    text-align: center;
+}
+.varka_img {
+    width: 1000px;
+}
+.mandragora {
+    position: absolute;
+    text-align: center;
+}
+.mandragora_img {
+    width: 1000px;
+}
